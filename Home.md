@@ -10,17 +10,6 @@ This tuple is:
 - Structural
 - Constexpr
 
-This library is:
-- Single header only
-- No external dependency
-- Lightweight
-- Portable
-- Tiny (< 300 loc)
-- Entirely constexpr
-- Free from any namespace/ADL polution (only exposing required ADL)
-- Free from any preprocessor, codegen, or hacks.
-- Free from any nested errors (all functions are strictly restraint)
-
 # Example
 ```cpp
 auto constexpr tuple = tpl::tuple{123, "test", nullptr};
